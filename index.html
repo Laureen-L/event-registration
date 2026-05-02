@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Future Summit</title>
+
+  <!--Link to CSS-->
+  <link rel="stylesheet" href="style.css" </head>
+
+<body>
+
+  <div class="container">
+    <h1>Tech Future Summit</h1>
+    <p>Register to join the biggest tech event on campus!</p>
+
+    <form id="registrationForm">
+
+      <label>Full Name</label>
+      <input type="text" id="name">
+
+      <label>Email Address</label>
+      <input type="email" id="email">
+
+      <label>Phone Number</label>
+      <input type="text" id="phone">
+
+      <label>Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+
+      <label>Select Track</label>
+      <select id="track">
+        <option value="">--Choose a track--</option>
+        <option value="ai">Artificial Intelligence(AI)</option>
+        <option value="cyber">Cybersecurity</option>
+      </select>
+
+      <div class="terms">
+        <label>
+          <input type="checkbox" id="terms">
+          I agree to the terms
+        </label>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+  <!-- Link to JS -->
+   <script src="script.js"></script>
+
+</body>
+</html>

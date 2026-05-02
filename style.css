@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/*Main container*/
+.container {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/*Headings*/
+h1 {
+  text-align: center;
+
+}
+
+/*Form elements*/
+label {
+  display: block;
+  margin-top: 10px;
+
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+/*Gender layout*/
+.gender {
+  display: flex;
+  gap:10px;
+}
+
+.terms {
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/*Button*/
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/*Message*/
+#message {
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
